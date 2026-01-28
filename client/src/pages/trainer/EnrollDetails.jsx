@@ -225,7 +225,18 @@ export default function EnrollDetails() {
       )}
 
       {/* Top cards */}
+<<<<<<< HEAD
       <div style={{ display: "grid", gap: 14, gridTemplateColumns: "2fr 1fr 1fr 1fr 1fr" }}>
+=======
+      <div
+        style={{
+          display: "grid",
+          gap: 14,
+          // ✅ responsive: auto-wrap cards on smaller screens
+          gridTemplateColumns: "repeat(auto-fit, minmax(220px, 1fr))",
+        }}
+      >
+>>>>>>> admin_side
         <div style={card}>
           <div style={{ display: "grid", gap: 10 }}>
             <div style={{ fontSize: 13, color: "#666", fontWeight: 800 }}>Select Course</div>
@@ -258,9 +269,16 @@ export default function EnrollDetails() {
         <div
           style={{
             display: "grid",
+<<<<<<< HEAD
             gridTemplateColumns: "2fr 1fr auto",
             gap: 14,
             alignItems: "center",
+=======
+            gap: 14,
+            alignItems: "center",
+            // ✅ responsive: wrap filters
+            gridTemplateColumns: "repeat(auto-fit, minmax(220px, 1fr))",
+>>>>>>> admin_side
           }}
         >
           <input
@@ -290,7 +308,12 @@ export default function EnrollDetails() {
         ) : filtered.length === 0 ? (
           <p style={{ color: "#666" }}>No enrollments found for this course.</p>
         ) : (
+<<<<<<< HEAD
           <table style={{ width: "100%", borderCollapse: "collapse" }}>
+=======
+          <div style={{ overflowX: "auto" }}>
+            <table style={{ width: "100%", borderCollapse: "collapse", minWidth: 760 }}>
+>>>>>>> admin_side
             <thead>
               <tr style={{ textAlign: "left", color: "#666", fontSize: 13 }}>
                 <th style={th}>Student</th>
@@ -364,7 +387,12 @@ export default function EnrollDetails() {
                 );
               })}
             </tbody>
+<<<<<<< HEAD
           </table>
+=======
+            </table>
+          </div>
+>>>>>>> admin_side
         )}
       </div>
 
@@ -388,7 +416,11 @@ export default function EnrollDetails() {
                 />
               </div>
 
+<<<<<<< HEAD
               <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 10 }}>
+=======
+              <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(220px, 1fr))", gap: 10 }}>
+>>>>>>> admin_side
                 <div>
                   <label style={label}>Progress (0-100)</label>
                   <input
@@ -438,7 +470,11 @@ export default function EnrollDetails() {
             </div>
 
             <form onSubmit={submitEdit} style={{ display: "grid", gap: 10 }}>
+<<<<<<< HEAD
               <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 10 }}>
+=======
+              <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(220px, 1fr))", gap: 10 }}>
+>>>>>>> admin_side
                 <div>
                   <label style={label}>Progress (0-100)</label>
                   <input

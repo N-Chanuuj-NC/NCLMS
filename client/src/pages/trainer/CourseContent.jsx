@@ -449,7 +449,12 @@ function Card({ children }) {
 }
 
 /* styles */
+<<<<<<< HEAD
 const grid2 = { display: "grid", gridTemplateColumns: "1fr 1fr", gap: 10 };
+=======
+// ✅ responsive grid
+const grid2 = { display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(260px, 1fr))", gap: 10 };
+>>>>>>> admin_side
 
 const label = { display: "block", fontSize: 13, color: "#666", marginBottom: 6 };
 

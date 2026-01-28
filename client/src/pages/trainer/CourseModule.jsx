@@ -393,8 +393,14 @@ function Card({ children }) {
 }
 
 /* styles */
+<<<<<<< HEAD
 const grid2 = { display: "grid", gridTemplateColumns: "1fr 1fr", gap: 10 };
 const grid3 = { display: "grid", gridTemplateColumns: "1fr 1fr 1fr", gap: 10 };
+=======
+// ✅ responsive grids
+const grid2 = { display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(260px, 1fr))", gap: 10 };
+const grid3 = { display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(220px, 1fr))", gap: 10 };
+>>>>>>> admin_side
 
 const label = { display: "block", fontSize: 13, color: "#666", marginBottom: 6 };
 
@@ -425,11 +431,21 @@ const textarea = {
   resize: "vertical",
 };
 
+<<<<<<< HEAD
 const courseRow = {
   display: "grid",
   gridTemplateColumns: "1fr auto",
   gap: 12,
   alignItems: "center",
+=======
+// ✅ allow actions to wrap on smaller screens
+const courseRow = {
+  display: "flex",
+  gap: 12,
+  alignItems: "center",
+  justifyContent: "space-between",
+  flexWrap: "wrap",
+>>>>>>> admin_side
   padding: 12,
   borderRadius: 14,
   border: "1px solid #eee",

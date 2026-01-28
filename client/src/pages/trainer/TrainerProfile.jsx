@@ -272,7 +272,12 @@ function Field({ label, children }) {
 
 const card = { background: "#fff", border: "1px solid #eee", borderRadius: 16, padding: 16 };
 const input = { width: "100%", padding: "12px 14px", borderRadius: 12, border: "1px solid #ddd" };
+<<<<<<< HEAD
 const grid2 = { display: "grid", gridTemplateColumns: "1fr 1fr", gap: 14 };
+=======
+// ✅ responsive grid: auto-wrap into 1 column on small screens
+const grid2 = { display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(260px, 1fr))", gap: 14 };
+>>>>>>> admin_side
 
 const btnDark = { padding: "10px 14px", borderRadius: 12, border: "none", background: "#7c3aed", color: "#fff", cursor: "pointer", fontWeight: 900 };
 const btnOutline = { padding: "10px 14px", borderRadius: 12, border: "1px solid #ddd", background: "#fff", cursor: "pointer", fontWeight: 900 };

@@ -54,7 +54,18 @@ export default function TrainerDashboard() {
       )}
 
       {/* Top stats */}
+<<<<<<< HEAD
       <div style={{ display: "grid", gap: 14, gridTemplateColumns: "repeat(4, minmax(0, 1fr))" }}>
+=======
+      <div
+        style={{
+          display: "grid",
+          gap: 14,
+          // ✅ responsive: auto-wrap stat cards
+          gridTemplateColumns: "repeat(auto-fit, minmax(220px, 1fr))",
+        }}
+      >
+>>>>>>> admin_side
         <Stat label="My Courses" value={cards.myCourses} />
         <Stat label="Total Enrolled in Courses" value={cards.totalEnrolled} />
         <Stat label="Pending Submissions" value={cards.pendingSubmissions} />
@@ -62,7 +73,18 @@ export default function TrainerDashboard() {
       </div>
 
       {/* Middle row */}
+<<<<<<< HEAD
       <div style={{ display: "grid", gap: 14, gridTemplateColumns: "2fr 1.4fr 1.4fr" }}>
+=======
+      <div
+        style={{
+          display: "grid",
+          gap: 14,
+          // ✅ responsive: stack cards on small screens
+          gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))",
+        }}
+      >
+>>>>>>> admin_side
         <div style={card}>
           <h3 style={{ marginTop: 0 }}>Quick Actions</h3>
           <div style={{ display: "flex", gap: 12, flexWrap: "wrap" }}>
@@ -97,7 +119,18 @@ export default function TrainerDashboard() {
       </div>
 
       {/* Bottom row */}
+<<<<<<< HEAD
       <div style={{ display: "grid", gap: 14, gridTemplateColumns: "2fr 1fr" }}>
+=======
+      <div
+        style={{
+          display: "grid",
+          gap: 14,
+          // ✅ responsive: stack cards on small screens
+          gridTemplateColumns: "repeat(auto-fit, minmax(320px, 1fr))",
+        }}
+      >
+>>>>>>> admin_side
         <div style={card}>
           <h3 style={{ marginTop: 0 }}>Recent Pending Submissions</h3>
 
@@ -106,7 +139,12 @@ export default function TrainerDashboard() {
           ) : (data?.recentPending?.length || 0) === 0 ? (
             <p style={{ color: "#666" }}>No pending items right now.</p>
           ) : (
+<<<<<<< HEAD
             <table style={{ width: "100%", borderCollapse: "collapse" }}>
+=======
+            <div style={{ overflowX: "auto" }}>
+              <table style={{ width: "100%", borderCollapse: "collapse", minWidth: 720 }}>
+>>>>>>> admin_side
               <thead>
                 <tr style={{ textAlign: "left", color: "#666", fontSize: 13 }}>
                   <th style={th}>Student</th>
@@ -125,7 +163,12 @@ export default function TrainerDashboard() {
                   </tr>
                 ))}
               </tbody>
+<<<<<<< HEAD
             </table>
+=======
+              </table>
+            </div>
+>>>>>>> admin_side
           )}
 
           <div style={{ display: "flex", justifyContent: "flex-end", marginTop: 12 }}>

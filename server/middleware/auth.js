@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 const jwt = require("jsonwebtoken");
+=======
+const jwt = require('jsonwebtoken');
+>>>>>>> admin_side
 
 // Accepts either:
 // - Authorization: Bearer <token>
@@ -6,6 +10,7 @@ const jwt = require("jsonwebtoken");
 exports.protect = (req, res, next) => {
   try {
     const header = req.headers.authorization;
+<<<<<<< HEAD
     const xToken = req.headers["x-auth-token"];
 
     let token = null;
@@ -14,6 +19,16 @@ exports.protect = (req, res, next) => {
 
     if (!token) {
       return res.status(401).json({ message: "No token provided" });
+=======
+    const xToken = req.headers['x-auth-token'];
+
+    let token = null;
+    if (header && header.startsWith('Bearer ')) token = header.split(' ')[1];
+    else if (xToken) token = xToken;
+
+    if (!token) {
+      return res.status(401).json({ message: 'No token provided' });
+>>>>>>> admin_side
     }
 
     const decoded = jwt.verify(token, process.env.JWT_SECRET);
@@ -25,6 +40,7 @@ exports.protect = (req, res, next) => {
 
     next();
   } catch (err) {
+<<<<<<< HEAD
     return res.status(401).json({ message: "Invalid or expired token" });
   }
 };
@@ -33,6 +49,29 @@ exports.protect = (req, res, next) => {
 exports.trainerOnly = (req, res, next) => {
   if (req.user?.role !== "trainer") {
     return res.status(403).json({ message: "Trainer access only" });
+=======
+    return res.status(401).json({ message: 'Invalid or expired token' });
+  }
+};
+
+exports.trainerOnly = (req, res, next) => {
+  if (req.user?.role !== 'trainer') {
+    return res.status(403).json({ message: 'Trainer access only' });
+  }
+  next();
+};
+
+exports.studentOnly = (req, res, next) => {
+  if (req.user?.role !== 'student') {
+    return res.status(403).json({ message: 'Student access only' });
+  }
+  next();
+};
+
+exports.adminOnly = (req, res, next) => {
+  if (req.user?.role !== 'admin') {
+    return res.status(403).json({ message: 'Admin access only' });
+>>>>>>> admin_side
   }
   next();
 };

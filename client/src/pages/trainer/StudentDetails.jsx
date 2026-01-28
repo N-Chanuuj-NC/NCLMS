@@ -287,7 +287,12 @@ function Card({ children }) {
 }
 
 /* styles */
+<<<<<<< HEAD
 const grid2 = { display: "grid", gridTemplateColumns: "1fr 1fr", gap: 10 };
+=======
+// ✅ responsive grid
+const grid2 = { display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(260px, 1fr))", gap: 10 };
+>>>>>>> admin_side
 const label = { display: "block", fontSize: 13, color: "#666", marginBottom: 6 };
 const input = { width: "100%", padding: "10px 12px", borderRadius: 12, border: "1px solid #ddd" };
 const row = { display: "grid", gridTemplateColumns: "1fr auto", gap: 12, alignItems: "center", padding: 12, borderRadius: 14, border: "1px solid #eee", background: "#fafafa" };

@@ -18,6 +18,13 @@
     "express": "^5.2.1",
     "jsonwebtoken": "^9.0.3",
     "mongoose": "^9.1.4",
+<<<<<<< HEAD
     "nodemon": "^3.1.11"
   }
 }
+=======
+    "nodemon": "^3.1.11",
+    "socket.io": "^4.7.5"
+  }
+}
+>>>>>>> admin_side

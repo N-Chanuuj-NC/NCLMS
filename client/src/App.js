@@ -27,11 +27,21 @@ import StudentDetails from './pages/trainer/StudentDetails';
 import TrainerProfile from './pages/trainer/TrainerProfile';
 
 // Admin Pages
+<<<<<<< HEAD
+=======
+import AdminLayout from './components/layout/AdminLayout';
+>>>>>>> admin_side
 import AdminDashboard from './pages/admin/AdminDashboard';
 import ManageUsers from './pages/admin/ManageUsers';
 import ManageCourses from './pages/admin/ManageCourses';
 import Reports from './pages/admin/Reports';
+<<<<<<< HEAD
 import Settings from './pages/admin/Settings';
+=======
+import RecentActivity from './pages/admin/RecentActivity';
+import Settings from './pages/admin/Settings';
+import AdminProfile from './pages/admin/AdminProfile';
+>>>>>>> admin_side
 
 
 
@@ -76,11 +86,27 @@ function App() {
 
           {/* Protected Admin Routes */}
           <Route element={<ProtectedRoute allowedRoles={['admin']} />}>
+<<<<<<< HEAD
             <Route path="/admin/dashboard" element={<AdminDashboard />} />
             <Route path="/admin/users" element={<ManageUsers />} />
             <Route path="/admin/courses" element={<ManageCourses />} />
             <Route path="/admin/reports" element={<Reports />} />
             <Route path="/admin/settings" element={<Settings />} />
+=======
+            <Route path="/admin" element={<AdminLayout />}>
+              <Route index element={<Navigate to="dashboard" replace />} />
+              <Route path="dashboard" element={<AdminDashboard />} />
+              <Route path="users" element={<ManageUsers />} />
+              <Route path="courses" element={<ManageCourses />} />
+              <Route path="feedback" element={<Reports />} />
+              <Route path="activity" element={<RecentActivity />} />
+              <Route path="settings" element={<Settings />} />
+              <Route path="profile" element={<AdminProfile />} />
+
+              {/* backward-compat */}
+              <Route path="reports" element={<Navigate to="/admin/feedback" replace />} />
+            </Route>
+>>>>>>> admin_side
           </Route>
 
           {/* Default Redirect */}
